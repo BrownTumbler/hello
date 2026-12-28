@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이번 주 점심 메뉴 후보</title>
+<style>
+  :root {
+    --ink: #1f2937;
+    --muted: #5b6472;
+    --line: #e3e7ec;
+    --accent: #2f6feb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 16px;
+    background: #f2f5f9;
+    color: var(--ink);
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", "Nanum Gothic", sans-serif;
+    line-height: 1.55;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(17, 24, 39, 0.08);
+  }
+  h1 {
+    margin: 0 0 6px;
+    font-size: 1.45rem;
+    letter-spacing: -0.01em;
+  }
+  .week {
+    margin: 0 0 24px;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.98rem;
+  }
+  caption {
+    padding: 0 0 12px;
+    text-align: left;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+  th, td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  thead th {
+    background: #f7f9fc;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  tbody tr:nth-child(even) { background: #fafbfd; }
+  tbody tr:hover { background: #eaf1fe; }
+  .day {
+    width: 90px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .menu {
+    width: 170px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .note {
+    margin: 20px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  @media (max-width: 520px) {
+    main { padding: 22px 18px; }
+    table { font-size: 0.9rem; }
+    th, td { padding: 12px 8px; }
+    .day, .menu { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+  <main>
+    <h1>이번 주 점심 메뉴 후보</h1>
+    <p class="week">2026년 12월 21일(월) ~ 12월 25일(금) · 5개 메뉴</p>
+
+    <table>
+      <caption>요일별 점심 메뉴</caption>
+      <thead>
+        <tr>
+          <th scope="col">요일</th>
+          <th scope="col">메뉴</th>
+          <th scope="col">특징</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="day">월요일</td>
+          <td class="menu">김치찌개 백반</td>
+          <td>구수한 국물과 계란말이로 든든한 한 끼</td>
+        </tr>
+        <tr>
+          <td class="day">화요일</td>
+          <td class="menu">제육볶음 정식</td>
+          <td>매콤한 제육볶음과 쌈 채소 곁들임</td>
+        </tr>
+        <tr>
+          <td class="day">수요일</td>
+          <td class="menu">카레라이스</td>
+          <td>달큰한 카레에 밥, 간단하고 빠른 식사</td>
+        </tr>
+        <tr>
+          <td class="day">목요일</td>
+          <td class="menu">비빔밥</td>
+          <td>나물과 고추장, 입맛 없을 때 좋은 한 그릇</td>
+        </tr>
+        <tr>
+          <td class="day">금요일</td>
+          <td class="menu">돈까스 정식</td>
+          <td>바삭한 돈까스와 샐러드, 주말 전 마무리</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="note">외부 라이브러리나 웹 폰트 없이 만든 단일 HTML 파일입니다.</p>
+  </main>
+</body>
+</html>
